@@ -1,7 +1,8 @@
 """Draw a 1024x1024 PNG: an innocent cat beside a sofa it definitely didn't touch.
 
-The cushion carries a cat-shaped dent, claw marks and fur; the cat wears a halo.
-Pure standard library. Writes /output/entry.png.
+The cushion carries a cat-shaped dent, claw marks and orange fur; the cat,
+halo on and eyes wide, has clearly never met this sofa. Pure standard
+library. Writes /output/entry.png.
 """
 
 import math
